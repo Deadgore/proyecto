@@ -927,7 +927,7 @@ const tourPagesData = {
   2: {
     title: "Banco de temas",
     text: "En esta sección encontrarás el banco de temas disponibles para estudiar.<br><br>Cada tema incluye un breve resumen o descripción para que conozcas el contenido que se abordará antes de comenzar. Simplemente selecciona el tema que desees explorar para desplegar sus opciones.",
-    img: "/imagenes/2.jpeg"
+    img: "imagenes/2.jpeg"
   },
   3: {
     title: "Botón Contenido",
