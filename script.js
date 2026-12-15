@@ -927,17 +927,17 @@ const tourPagesData = {
   2: {
     title: "Banco de temas",
     text: "En esta sección encontrarás el banco de temas disponibles para estudiar.<br><br>Cada tema incluye un breve resumen o descripción para que conozcas el contenido que se abordará antes de comenzar. Simplemente selecciona el tema que desees explorar para desplegar sus opciones.",
-    img: "/imagenes/2.jpeg"
+    img: "./imagenes/2.jpeg"
   },
   3: {
     title: "Botón Contenido",
     text: "Cada tema posee el botón Contenido.<br><br>Al hacer clic sobre él se abrirá el material de estudio correspondiente, donde podrás revisar toda la información necesaria antes de realizar las actividades.<br><br>Te recomendamos leer el contenido completo antes de jugar.",
-    img: "/imagenes/3.jpeg"
+    img: "./imagenes/3.jpeg"
   },
   4: {
     title: "Juega y Aprende",
     text: "Después de estudiar el contenido podrás presionar el botón Juega y Aprende.<br><br>Se abrirá un juego interactivo relacionado con el tema revisado, permitiéndote reforzar tus conocimientos de una manera divertida y dinámica.",
-    img: "/imagenes/4.jpeg"
+    img: "./imagenes/4.jpeg"
   },
   5: {
     title: "¡Muchas gracias!",
